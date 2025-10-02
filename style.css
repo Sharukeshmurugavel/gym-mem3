@@ -1,0 +1,39 @@
+body {
+  margin:0; font-family:Arial,sans-serif; background:#f4f6f8; color:#333;
+}
+h1,h2{text-align:center;}
+.section{display:none; padding:40px;}
+.section.active{display:block;}
+
+/* Navbar */
+.navbar{background:#222; padding:15px; color:#fff; display:flex; justify-content:space-between; align-items:center;}
+.navbar ul{list-style:none; display:flex; margin:0; padding:0;}
+.navbar ul li{margin:0 10px;}
+.navbar ul li a{color:#000000; text-decoration:none;}
+.navbar ul li a:hover{text-decoration:underline;}
+
+/* Welcome Box */
+.welcome-box{
+  max-width:400px; margin:50px auto; padding:40px 20px; text-align:center;
+  background:#fff; border-radius:30px; box-shadow:0 6px 20px rgba(0,0,0,0.1);
+}
+.welcome-box h2{margin-bottom:15px; color:#f44336;}
+.welcome-box p{font-size:16px; line-height:1.5; color:#555;}
+
+/* Memberships */
+.membership-list{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px;}
+.membership{background:#fff; padding:20px; border-radius:8px; box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+.membership:hover{transform:translateY(-5px); box-shadow:0 8px 25px rgba(0,0,0,0.15); transition:0.3s;}
+button{margin:5px; padding:10px; border:none; border-radius:6px; background:#0077cc; color:#fff; cursor:pointer;}
+button:hover{opacity:0.9; transform:scale(1.05); transition:0.2s;}
+
+/* Lists */
+ul{margin-top:20px; list-style:none; padding:0;}
+ul li{background:#fff; padding:10px; margin:5px 0; border-radius:6px; display:flex; justify-content:space-between; align-items:center;}
+ul li button{background:red; border:none; padding:5px 10px; border-radius:4px; color:#fff;}
+
+/* Modal */
+.modal{display:none; position:fixed; z-index:1000; left:0; top:0; width:100%; height:100%; background:rgba(0,0,0,0.6); justify-content:center; align-items:center;}
+.modal-content{background:#fff; padding:20px; width:300px; border-radius:8px; text-align:center;}
+.close{float:right; font-size:20px; cursor:pointer;}
+input{padding:10px; margin:5px; border:1px solid #ccc; border-radius:6px; width:90%;}
